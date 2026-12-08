@@ -44,6 +44,6 @@ class JobHandler(BaseHTTPRequestHandler):
 
 
 if __name__ == "__main__":
-    server = HTTPServer(("127.0.0.1", 8000), JobHandler)
-    print("Job API running at http://127.0.0.1:8000")
+    server = HTTPServer(("0.0.0.0", 8000), JobHandler)
+    print("Job API running at http://0.0.0.0:8000")
     server.serve_forever()
